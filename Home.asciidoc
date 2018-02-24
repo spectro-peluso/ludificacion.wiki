@@ -1,7 +1,9 @@
 # Roadmap de Diseño y Ludificación
 
-## Milestone1
-
+## Definición del proyecto
+* Componentes bàsicos
+* Objetivo mínimo viable
+* Terapia
 ### Como usuario puedo: 
 * 1
 * 2
